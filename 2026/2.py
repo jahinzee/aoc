@@ -15,6 +15,7 @@ with fileinput.input() as f:
 
 # ******** Part A ********
 
+
 COLOURS = "roygbv"
 
 
@@ -50,6 +51,7 @@ def robot(program: str) -> Iterator[int]:
 
 distance = sum(robot(data))
 print(distance)
+
 
 # ******** Part B ********
 
